@@ -1,4 +1,4 @@
-python --version выводит версию 3.11+
-git --version работает в терминале
-Репозиторий fullstack-learning виден на GitHub
-В репозитории есть первый коммит с README.md
+1.python --version выводит версию 3.11+
+2.git --version работает в терминале
+3.Репозиторий fullstack-learning виден на GitHub
+4.В репозитории есть первый коммит с README.md
