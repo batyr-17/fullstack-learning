@@ -1,0 +1,29 @@
+h1 {
+  text-align: center;
+}
+p { 
+    margin: 5px 0;
+}
+
+section {
+    margin-bottom: 20px;
+}
+
+nav a { 
+    margin-right: 15px;
+}
+body {
+    background-color:rgb(255, 255, 255);
+    font-family: Arial;
+    
+}
+.photo {
+    display: block;
+    margin: 0 auto;
+    position: relative;
+    left: 400px;
+    top: -350px;
+    width: 500px;
+}
+
+
